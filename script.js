@@ -75,7 +75,8 @@ document.addEventListener('DOMContentLoaded',()=>{
      <p class="text-[10px] uppercase tracking-[0.2em] text-gxm-gold">${p.mat}</p>
      <h3 class="font-editorial text-2xl mt-1 group-hover:text-gxm-gold transition-colors">${p.name}</h3>
      <p class="text-xs font-light text-gxm-taupe mt-1">${p.sub}</p></article>`).join('');
-    document.getElementById('count-all').textContent=PIECES.length;
+    const countAll=document.getElementById('count-all');
+    if(countAll)countAll.textContent=PIECES.length;
     document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
   }
 
